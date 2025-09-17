@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3748473220",
+    "project_id": "streamer-e581d",
+    "storage_bucket": "streamer-e581d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3748473220:android:14b43650c1049a2eabd5d1",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmv1DXkseNDgc-bjI5KymOByPR133vTTQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
