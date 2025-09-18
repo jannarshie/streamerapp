@@ -2,15 +2,18 @@
 import 'package:flutter/material.dart';
 import 'package:myapp/widgets/movie_card.dart';
 
+import '../data/model/movie_data.dart';
+import '../screens/movie_detail_screen.dart';
+
 class MovieCarousel extends StatelessWidget {
   const MovieCarousel({
     super.key,
     required this.title,
-    required this.imageUrls,
+    required this.movies,
   });
 
   final String title;
-  final List<String> imageUrls;
+  final List<Movie> movies;
 
   @override
   Widget build(BuildContext context) {
@@ -33,11 +36,21 @@ class MovieCarousel extends StatelessWidget {
           child: ListView.builder(
             scrollDirection: Axis.horizontal,
             padding: const EdgeInsets.symmetric(horizontal: 16.0),
-            itemCount: imageUrls.length,
+            itemCount: movies.length,
             itemBuilder: (context, index) {
+              final movie = movies[index];
               return Padding(
                 padding: const EdgeInsets.only(right: 12.0),
-                child: MovieCard(imageUrl: imageUrls[index]),
+                child: MovieCard2(movie: movie,
+                    onTap: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => MovieDetailScreen(movieId: movie.id),
+                    ),
+                  );
+                }
+                ),
               );
             },
           ),
